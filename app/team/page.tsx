@@ -76,6 +76,7 @@ const team = [
           "/documents/team/bugasova/professional development/Bugasova-1.jpg",
           "/documents/team/bugasova/professional development/Bugasova Certificate of Advanced Training 2023.jpg",
           "/documents/team/bugasova/professional development/Bugasova Certificate of Advanced Training 2025.jpg",
+          "/documents/team/bugasova/professional development/Bugasova Certificate of Advanced Training 2026.jpg",
         ],
       },
     ],
@@ -121,6 +122,7 @@ const team = [
           "/documents/team/dorozhkina/professional development/Dorozhkina Certificate of Advanced Training 2023.jpg",
           "/documents/team/dorozhkina/professional development/Dorozhkina Certificate of Advanced Training 2025.jpg",
           "/documents/team/dorozhkina/professional development/Dorozhkina-2.jpg",
+          "/documents/team/dorozhkina/professional development/Dorozhkina Certificate of Advanced Training 2026.jpg",
         ],
       },
     ],
@@ -163,6 +165,7 @@ const team = [
         files: [
           "/documents/team/mishchenko/professional development/Mishchenko Certificate 30.09.24.jpg",
           "/documents/team/mishchenko/professional development/MISHCHENKO LYUDMILA ANATOLYEVNA_2025_0010001.jpg",
+          "/documents/team/mishchenko/professional development/MISHCHENKO LYUDMILA ANATOLYEVNA_2026_0010001.jpg",
         ],
       },
     ],
@@ -208,6 +211,7 @@ const team = [
         files: [
           "/documents/team/zaitseva/professional development/Zaytsev Certificate 10.06.24.jpg",
           "/documents/team/zaitseva/professional development/ZAYTSEVA VALENTINA IVANOVNA_2025_0010001.jpg",
+          "/documents/team/zaitseva/professional development/ZAYTSEVA VALENTINA IVANOVNA_2026_0010001.jpg",
         ],
       },
     ],
